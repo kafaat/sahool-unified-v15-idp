@@ -1,8 +1,8 @@
-fastapi>=0.162.0,<1.0.0
+fastapi>=0.165.0,<1.0.0
 uvicorn[standard]>=0.54.0,<1.0.0
 pydantic==2.14.4
 python-multipart>=0.0.22
-httpx>=0.28.1,<1.0.0
+httpx>=0.29.0,<1.0.0
 
 # ML/AI Dependencies for Disease Detection - مكتبات التعلم الآلي لاكتشاف الأمراض
 numpy>=1.26.0,<2.0.0  # Pin <2.0 to prevent compiled module mismatch with torch/transformers built against 1.x

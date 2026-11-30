@@ -29,7 +29,7 @@ pydantic-core>=2.27.0
 # ─────────────────────────────────────────────────────────────────────────────
 # HTTP Clients
 # ─────────────────────────────────────────────────────────────────────────────
-httpx==0.28.1
+httpx==0.29.0
 aiohttp>=3.14.4,<4.0.0  # Current HTTP parser and decompression security fixes
 
 # Transitive dependencies - minimum secure versions for OWASP/CVE compliance

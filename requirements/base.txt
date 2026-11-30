@@ -11,7 +11,7 @@ uvicorn[standard]>=0.34.0,<1.0.0
 pydantic==2.14.4
 
 # Async HTTP Client
-httpx==0.28.1
+httpx==0.29.0
 
 # File Uploads (required by FastAPI for multipart form data)
 python-multipart>=0.0.34  # Constrained to ==0.0.22 by constraints.txt

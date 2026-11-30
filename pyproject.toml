@@ -15,7 +15,7 @@ base = [
     "starlette>=1.3.1,<2.0.0",  # Patched request/response handling
     "uvicorn[standard]==0.54.0",
     "pydantic==2.14.4",  # Match the existing central constraint
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "anyio>=4.14.2,<5.0.0",  # CVE-2026-63374
     "certifi>=2026.10.23",  # GHSA-6q48-6c7w-9gw2
     "idna>=3.15,<4.0.0",  # Current security fixes for IDNA processing
@@ -32,7 +32,7 @@ infrastructure = [
     "redis>=7.1.0,<8.0.0",
     # Active services use PyJWT; the separately packaged legacy auth app owns its JWT dependency.
     "PyJWT>=2.15.1,<3.0.0",  # Security floor shared with apps/services/shared/auth
-    "passlib[bcrypt]==1.7.4",
+    "passlib[bcrypt]==1.9.5",
     "bcrypt>=4.2.0,<5.0.0",  # Match the central passlib-compatible constraint
     # Security: minimum versions to fix known CVEs
     "cryptography>=50.0.2,<51.0.0",  # CVE-2026-69247/69248/69249 and bundled OpenSSL fixes

@@ -2,14 +2,14 @@
 # خدمة تحسين التسوية - المتطلبات
 
 # FastAPI framework
-fastapi>=0.162.0,<1.0.0
+fastapi>=0.165.0,<1.0.0
 uvicorn[standard]>=0.54.0,<1.0.0
 pydantic==2.14.4
 pydantic-settings==2.16.3
 # Async support
 anyio==4.14.2  # CVE-2026-63374: IDNA 2008 TLS hostname validation
 # HTTP client (for potential external calls)
-httpx==0.28.1
+httpx==0.29.0
 # Database (optional)
 asyncpg>=0.30.0,<1.0.0
 # Message queue (optional)

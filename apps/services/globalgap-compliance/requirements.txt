@@ -5,7 +5,7 @@
 asyncpg>=0.30.0
 
 # Web Framework
-fastapi>=0.162.0,<1.0.0
+fastapi>=0.165.0,<1.0.0
 uvicorn[standard]>=0.54.0,<1.0.0
 
 # Data Validation
@@ -23,7 +23,7 @@ python-dateutil>=2.8.2
 structlog>=24.4.0,<26.0.0
 
 # HTTP Client
-httpx>=0.28.1,<1.0.0
+httpx>=0.29.0,<1.0.0
 
 # NATS Messaging
 nats-py>=2.6.0,<3.0.0

@@ -13,7 +13,7 @@ pytest-timeout>=2.1.0
 pytest-xdist>=3.3.1  # For parallel test execution
 
 # HTTP Testing
-httpx>=0.25.0
+httpx>=0.29.0
 requests>=2.31.0
 requests-mock>=1.11.0
 

@@ -4,7 +4,7 @@
 # Version: 16.0.0
 
 # HTTP Client for API requests
-httpx==0.28.1
+httpx==0.29.0
 
 
 # Utilities

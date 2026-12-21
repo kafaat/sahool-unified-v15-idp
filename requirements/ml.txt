@@ -14,4 +14,4 @@ Pillow==13.0.0  # CVE-2026-25990, CVE-2026-40192 (FITS GZIP decompression bomb) 
 numpy>=1.26.0,<2.0.0  # Pin <2.0 to prevent compiled module mismatch with torch/transformers built against 1.x
 
 # Machine Learning
-tensorflow-cpu==2.21.0
+tensorflow-cpu==2.22.0

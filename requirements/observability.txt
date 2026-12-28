@@ -5,12 +5,12 @@
 # Synced with constraints.txt
 
 # Prometheus Metrics
-prometheus-client==0.26.0
+prometheus-client==0.27.0
 
 # OpenTelemetry Stack
-opentelemetry-api==1.45.2
-opentelemetry-sdk==1.45.2
-opentelemetry-instrumentation-fastapi==0.66b1
+opentelemetry-api==1.46.2
+opentelemetry-sdk==1.46.2
+opentelemetry-instrumentation-fastapi==0.67b2
 
 # Structured Logging
 structlog>=25.0.0,<26.0.0
